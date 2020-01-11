@@ -2,4 +2,4 @@ This is to organize service naming in the entire framework. Considering the vers
 
 For Example: accounting-v1, customer-v2, ....
 
-For each service, we specify the `application.name` and it has to follow the pattern.
+For each service, we specify the `spring.application.name` and it has to follow the pattern.
