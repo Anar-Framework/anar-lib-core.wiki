@@ -1,0 +1,1 @@
+Anar Framework :: National Statistics and Information Authority (NSIA) Afghanistan
